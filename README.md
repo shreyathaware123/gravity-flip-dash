@@ -46,6 +46,10 @@ No libraries and no image or sound files. All the art is drawn with code and the
 2. Open `index.html` in a web browser (Chrome or Edge)
 3. Click or tap to start playing
 
+## Visit the game 
+
+- GitHub.io: <https://shreyathaware123.github.io/gravity-flip-dash/>
+
 ## Author
 
 **Shreya Thaware**
